@@ -1,0 +1,11 @@
+{
+  "name": "distributor-360",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1",
+    "pg": "^8",
+    "zod": "^3"
+  }
+}
